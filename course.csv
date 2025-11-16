@@ -1,0 +1,26 @@
+﻿course_code,lecture_credits,practical_credits,batch,faculty,course_name,domain
+cs-101,3,2,CSU-1,"L1, L2",FCP,cse
+ec-102,3,2,CSU-1,"L3, L4",DLD,ece
+as-103,3,2,CSU-1,L5,EP,ash
+ms-104,3,0,CSU-1,L6,EM,mcs
+ec-105,0,4,CSU-1,L7,ICT-WSI,ece
+ec-106,2,0,CSU-1,L8,ECA,ece
+hm-107,2,0,CSU-1,L9,IC,ash
+cs-301,3,2,CSU-3,"L10,L11",OS,cse
+cs-302,3,2,CSU-3,"L1, L2",DBMS,cse
+cs-303,3,2,CSU-3,"L10,L11",PFPS,cse
+cs-304,3,0,CSU-3,L12,AFL,cse
+ms-305,3,0,CSU-3,L6,PSA,mcs
+hm-306,2,0,CSU-3,L12,EBM,ash
+cs-101,3,2,ECU-1,"L1, L2",FCP,cse
+ec-102,3,2,ECU-1,"L3, L4",DLD,ece
+as-103,3,2,ECU-1,L5,EP,ash
+as-104,3,0,ECU-1,L6,EM,mcs
+ec-105,0,4,ECU-1,L7,ICT-WSI,ece
+ec-106,2,0,ECU-1,L8,ECA,ece
+cs-301,3,2,ECU-3,"L10,L11",OS,cse
+ec-302,3,0,ECU-3,"L8,L13",EN,ece
+ec-303,3,2,ECU-3,"L13,L14",EC,ece
+ec-304,3,2,ECU-3,"L13,L14",SNS,ece
+as-305,3,0,ECU-3,L6,PSA,mcs
+hm-306,2,0,ECU-3,L12,EBM,ash

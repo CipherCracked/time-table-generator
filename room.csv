@@ -1,0 +1,13 @@
+room,domain,type,capacity
+CL-1,,l,100
+CL-2,,l,100
+CL-3,,l,100
+CL-4,,l,100
+CL-5,,l,100
+CL-6,,l,100
+CSE-1,cse,p,50
+CSE-2,cse,p,50
+CSE-3,cse,p,50
+ECE-1,ash,p,50
+ECE-2,ece,p,50
+ECE-3,ece,p,50
